@@ -1,0 +1,19 @@
+{
+  "name": "web-tools",
+  "version": "0.1.0",
+  "description": "ToolBox — 20 个实用在线工具（开发/Excel/文本/财会/教育/脚本）",
+  "main": "app.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node tests/utils.test.js && node tests/dom.test.js",
+    "fixtures": "node tests/make-fixtures.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  }
+}
